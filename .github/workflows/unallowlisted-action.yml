@@ -1,0 +1,8 @@
+name: unallowlisted-action
+on: workflow_dispatch
+permissions: {}
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: rhysd/actionlint@v1.7.7
